@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+body {
+  background-color: #1b2838;
+  color: #ffffff;
+}
+
+h1 {
+  background-color: #081b31;
+  color: #fff;
+  height: 5rem;
+  line-height: 5rem; /* this is short trick that give an lineheight as the height to make the text center */
+}
+
+.choice {
+  height: 165px;
+  width: 165px;
+  border-radius: 50%;
+  /* as we give a border radius to it and as we hover on it the background color will be change to black */
+  /* now may be the pic will be not be that much center so we will give the display flex property to it */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 3px solid transparent;
+}
+.choice:hover {
+  cursor: pointer;
+  border: 3px solid #e2b96f;
+  background: rgba(226, 185, 111, 0.1);
+}
+
+img {
+  height: 150px;
+  width: 150px;
+  object-fit: cover; /* to fit the picture or element in the object*/
+  border-radius: 50%;
+}
+.choices {
+  /* we want to center our indiviual choice and want to bring them in same line so we give them display flex */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 5rem;
+}
+
+.score-board {
+  /* jo hamre score board hai os mai 2 div hai now ham chahte hai ek left ki side You vala aur right side mai BOT vala div ajaye */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  margin-top: 3rem;
+  gap: 5rem;
+}
+
+#user-score,
+#comp-score {
+  /* to make the score looks larger */
+  font-size: 4rem;
+}
+
+.msg-container {
+  margin-top: 5rem;
+}
+#msg {
+  /* we give the display inline cause we want that our element should take as much the font size space */
+  /* also the parent div we give the margin top cause we want some distance from the scores of YOU and BOT */
+  background-color: #081b31;
+  color: #fff;
+  font-size: 2rem;
+  display: inline;
+  padding: 1rem;
+  border-radius: 1rem;
+}

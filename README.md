@@ -1,0 +1,1 @@
+# A brwoser web based game in which a Human and the computer plays with each other and as the Human select their own option, computer also does, and then on the based of the rock-paper-scissor game rules the winner got the points.
